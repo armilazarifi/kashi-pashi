@@ -1,0 +1,6 @@
+.godot/
+build/
+dist/
+*.log
+Godot*.exe
+*.tpz

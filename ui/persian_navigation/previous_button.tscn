@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://ui/persian_navigation/previous_normal.png" id="1_normal"]
+[ext_resource type="Texture2D" path="res://ui/persian_navigation/previous_hover.png" id="2_hover"]
+[ext_resource type="Texture2D" path="res://ui/persian_navigation/previous_pressed.png" id="3_pressed"]
+[ext_resource type="Texture2D" path="res://ui/persian_navigation/previous_disabled.png" id="4_disabled"]
+[ext_resource type="Texture2D" path="res://ui/persian_navigation/previous_focused.png" id="5_focused"]
+
+[node name="PreviousTileButton" type="TextureButton"]
+custom_minimum_size = Vector2(64, 64)
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_default_cursor_shape = 2
+ignore_texture_size = true
+stretch_mode = 5
+tooltip_text = "قبلی"
+texture_normal = ExtResource("1_normal")
+texture_hover = ExtResource("2_hover")
+texture_pressed = ExtResource("3_pressed")
+texture_disabled = ExtResource("4_disabled")
+texture_focused = ExtResource("5_focused")
